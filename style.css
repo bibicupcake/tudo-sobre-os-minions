@@ -1,0 +1,122 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #FFFACD; 
+    color: #333;
+    margin: 0;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #4169E1; 
+    color: white;
+    padding: 30px 15px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    margin-top: 15px;
+    flex-wrap: wrap;
+}
+
+nav ul li { margin: 5px 15px; }
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    padding: 8px 15px;
+    border-radius: 20px;
+    transition: 0.3s;
+    background: rgba(255, 255, 255, 0.1);
+    display: inline-block;
+}
+
+nav ul li a:hover { background: rgba(255, 255, 255, 0.3); }
+
+main {
+    width: 800px;
+    max-width: 90%;
+    margin: 20px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+section {
+    border-bottom: 1px solid #eee;
+    padding: 30px 0;
+}
+
+section:last-child {
+    border-bottom: none;
+}
+
+.toggle-header {
+    color: #4169E1;
+    cursor: pointer;
+    padding: 15px;
+    background: #f9f9f9;
+    border-radius: 8px;
+    transition: 0.2s;
+    font-weight: bold;
+}
+
+.toggle-header:hover { background: #f0f0f0; }
+
+.content-panel {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.5s ease-in-out;
+}
+
+.content-panel.show {
+    max-height: 3000px;
+    padding: 15px 5px;
+}
+
+.content-image {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    margin: 20px auto;
+    display: block;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+footer {
+    background: #4169E1;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 1.5rem;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav ul li {
+        margin: 5px 0;
+    }
+
+    main {
+        padding: 15px;
+        width: 95%;
+    }
+
+    .toggle-header {
+        font-size: 1rem;
+    }
+}
